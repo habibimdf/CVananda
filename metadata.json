@@ -1,0 +1,6 @@
+{
+  "name": "CV. Ananda Global Resources",
+  "description": "Official website for CV. Ananda Global Resources - Producer & Exporter of Agro-Business Products",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
