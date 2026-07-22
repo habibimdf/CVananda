@@ -6,7 +6,7 @@ const productsData = {
     image: '/img/jamur-tiram-krispi.jpg',
     description: 'Cemilan olahan jamur tiram krispi berkualitas tinggi dari CV. Ananda Global Resources. Diproses secara higienis menggunakan teknologi penggorengan hampa (vacuum frying) tanpa bahan pengawet. Memiliki rasa gurih, renyah, lezat, serta kaya serat alami.',
     grade: 'Gurih Renyah Alami',
-    minimumOrder: 'Non Minimum'
+    minimumOrder: 'Non Minial'
   },
   'prod-media-tiram': {
     name: 'Media Budidaya Jamur Tiram (Baglog Jamur)',
@@ -22,7 +22,7 @@ const productsData = {
     image: '/img/jamur-kuping-kering.jpg',
     description: 'Jamur kuping hitam pilihan yang dikeringkan secara terstandar dan higienis. Dikemas rapi dalam standing pouch 100g, kaya akan serat pangan alami, memiliki tekstur renyah setelah diolah, dan sangat cocok untuk industri kuliner maupun kebutuhan harian.',
     grade: '100% Alami & Higienis',
-    minimumOrder: 'Non Minimum'
+    minimumOrder: 'Non Minimal'
   },
   // Backward compatibility keys
   'prod-jamur-tiram': {
